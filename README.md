@@ -30,6 +30,7 @@ WebSemantica/
 ├── mapping.rml.ttl                                   # Reglas de mapeo RML (CSV -> RDF)
 ├── app.py                                            # Aplicación web interactiva (Streamlit + RDFLib + PyDeck)
 ├── Comprobador.py                                    # Script de verificación SPARQL por consola
+├── requirements.txt                                  # Dependencias Python del proyecto
 └── README.md                                         # Documentación del proyecto
 ```
 
@@ -70,7 +71,7 @@ Namespace principal: `http://educamadrid.linkeddata.es/ontology/CentroEducativo#
 Instala las dependencias necesarias:
 
 ```bash
-pip install streamlit rdflib pandas pydeck
+pip install -r requirements.txt
 ```
 
 ### 2. Ejecutar la aplicación web
