@@ -16,8 +16,13 @@
         rml:referenceFormulation ql:CSV 
     ] ;
     rr:subjectMap [
-        rr:template "http://educamadrid.linkeddata.es/resource/EducationalOrganization/CentroEducativo/Madrid/{NOMBRE}" ;
+        rr:template "http://educamadrid.linkeddata.es/resource/EducationalOrganization/CentroEducativo/Madrid/{NOMBRE}-{PK}" ;
         rr:class ont:EducationalCenter
+    ] ;
+
+    rr:predicateObjectMap [
+        rr:predicate ont:pk ;
+        rr:objectMap [ rml:reference "PK" ; rr:datatype xsd:integer ]
     ] ;
 
     rr:predicateObjectMap [
